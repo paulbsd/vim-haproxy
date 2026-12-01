@@ -91,6 +91,7 @@ syntax keyword hapParam log                              skipwhite nextgroup=hap
 syntax keyword hapParam log-tag                          skipwhite nextgroup=hapString
 syntax keyword hapParam log-send-hostname                skipwhite nextgroup=hapString
 syntax keyword hapParam lua-load                         skipwhite nextgroup=hapLuaPathArgs
+syntax keyword hapParam lua-load-per-thread              skipwhite nextgroup=hapLuaPathArgs
 syntax keyword hapParam lua-prepend-path                 skipwhite nextgroup=hapLuaPathArgs
 syntax keyword hapParam master-worker                    skipwhite nextgroup=hapMwParam
 syntax keyword hapParam max-spread-checks                skipwhite nextgroup=hapNumber
